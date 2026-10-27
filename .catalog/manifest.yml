@@ -1,0 +1,11 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/apfxtech/FlipperSameGame.git
+    commit_sha: "0"
+
+short_description: SameGame is a tile-matching puzzle for Flipper Zero, ported from the Arduboy
+description: "@.catalog/APPSTORE.md"
+changelog: "@.catalog/CHANGELOG.md"
+screenshots:
+  - ".catalog/screenshots/1.png"
